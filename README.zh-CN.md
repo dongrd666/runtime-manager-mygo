@@ -2,7 +2,7 @@
 
 [English](README.md)
 
-基于 [MyGo](https://github.com/egoist/mygo) 框架（Go 编写）的 Windows 桌面 GUI 工具，统一管理并一键切换 JDK / Node / Go / Python / Rust 的多个已安装版本。当前版本 v1.0.18。
+基于 [MyGo](https://github.com/egoist/mygo) 框架（Go 编写）的 Windows 桌面 GUI 工具，统一管理并一键切换 JDK / Node / Go / Python 的多个已安装版本。当前版本 v1.0.18。
 
 ![版本切换器主界面](/assets/screenshot.png)
 
@@ -12,7 +12,7 @@
 
 - 列出各运行时已安装的版本，当前使用中的版本高亮显示。
 - 一键切换并联动系统环境变量：junction 重指 + Machine `PATH` / `JAVA_HOME` / `GOROOT` 直写（例 `JAVA_HOME=D:\dev\switch\current\java`，见 `switcher.go`）；支持撤销接管，还原接管前的原值。
-- 从镜像/官方源搜索并下载新版本：npmmirror / nodejs.org、golang.google.cn / dl.google.com、rsproxy / static.rust-lang.org、gh-proxy / GitHub 多候选地址并发测速，选最快的一条（`mirror.go`）。
+- 从镜像/官方源搜索并下载新版本：npmmirror / nodejs.org、golang.google.cn / dl.google.com、gh-proxy / GitHub 多候选地址并发测速，选最快的一条（`mirror.go`）。
 - 删除/卸载已纳管的版本（`switcher.go`「添加已有版本 / 卸载」）。
 - 日志面板：级别筛选、清空、钉底显示最新行（`view_test.go`、`logging.go`）。
 - 启动自我提权 UAC，界面显示管理员标识；拒绝 UAC 时降级运行并在界面上提示（`main.go`、`elevate.go`）。

@@ -2,7 +2,7 @@
 
 [简体中文](README.zh-CN.md)
 
-A Windows desktop GUI tool built on the [MyGo](https://github.com/egoist/mygo) framework (Go). It manages multiple installed versions of JDK / Node / Go / Python / Rust and switches between them in one click. Current version: v1.0.18.
+A Windows desktop GUI tool built on the [MyGo](https://github.com/egoist/mygo) framework (Go). It manages multiple installed versions of JDK / Node / Go / Python and switches between them in one click. Current version: v1.0.18.
 
 ![Version Switcher main window](/assets/screenshot.png)
 
@@ -12,7 +12,7 @@ A Windows desktop GUI tool built on the [MyGo](https://github.com/egoist/mygo) f
 
 - Lists installed versions per runtime, with the currently active version highlighted.
 - One-click switching with system environment takeover: junction retargeting plus direct writes to Machine `PATH` / `JAVA_HOME` / `GOROOT` (e.g. `JAVA_HOME=D:\dev\switch\current\java`, see `switcher.go`); takeover can be revoked to restore the original values.
-- Search and download new versions from mirrors/official sources: npmmirror / nodejs.org, golang.google.cn / dl.google.com, rsproxy / static.rust-lang.org, gh-proxy / GitHub — multiple candidate URLs are probed concurrently for throughput and the fastest is picked (`mirror.go`).
+- Search and download new versions from mirrors/official sources: npmmirror / nodejs.org, golang.google.cn / dl.google.com, gh-proxy / GitHub — multiple candidate URLs are probed concurrently for throughput and the fastest is picked (`mirror.go`).
 - Delete / uninstall managed versions (`switcher.go`, "add existing version / uninstall").
 - Log panel: level filtering, clear, pinned to bottom so the latest line is always visible (`view_test.go`, `logging.go`).
 - Elevates itself via UAC at startup and shows an admin badge in the UI; if UAC is declined, it runs in a degraded mode with an in-app notice (`main.go`, `elevate.go`).
