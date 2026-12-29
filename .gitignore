@@ -1,0 +1,21 @@
+node_modules/
+/dist/
+# mygo build 的输出目录；build/ 里只有打包资源需要入库
+/build/*
+!/build/app.manifest
+!/build/icon.ico
+/.mygo/
+mygo_windows_*.syso
+# build.ps1 临时生成的资源目标文件（编译后即删）
+rsrc_windows_*.syso
+
+.playwright-mcp/
+
+# 构建产物与日志
+*.exe
+/bin/
+*.log
+
+# 设计稿与本地 agent 配置，不入库
+mockups/
+.agents/

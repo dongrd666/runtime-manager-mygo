@@ -1,0 +1,6 @@
+{
+  "name": "版本切换器",
+  "identifier": "com.github.dongrd666.runtimemanager",
+  "version": "1.0.18",
+  "out": "build"
+}
